@@ -71,4 +71,4 @@ The run reads the team's bucket, so you need access to it. A single-node cluster
 
 ## AI disclosure
 
-Devansh's AI disclosure is in the notebook's final section. Each teammate's own disclosure is listed there too, once they've added it.
+Devansh's AI disclosure is in the notebook's final section.
